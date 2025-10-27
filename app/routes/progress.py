@@ -4,8 +4,9 @@ from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 from typing import List
 from app.database import get_db
-from app.models import Progress, User
-from app.schemas import ProgressCreate, ProgressResponse
+from app.models.progress import Progress
+from app.models.user import User
+from app.schemas.progress import ProgressCreate, ProgressResponse
 
 router = APIRouter(prefix="/progress", tags=["progress"])
 

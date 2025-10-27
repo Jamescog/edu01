@@ -22,9 +22,16 @@ edu01/
 ├── app/
 │   ├── main.py           # FastAPI app entry point
 │   ├── database.py       # Database configuration
-│   ├── models.py         # SQLAlchemy models
-│   ├── schemas.py        # Pydantic schemas
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── user.py       # User model
+│   │   └── progress.py   # Progress model
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── user.py       # User schemas
+│   │   └── progress.py   # Progress schemas
 │   └── routes/
+│       ├── __init__.py
 │       ├── users.py      # User endpoints
 │       └── progress.py   # Progress endpoints
 ├── venv/                 # Virtual environment
